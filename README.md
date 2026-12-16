@@ -10,9 +10,11 @@ Each folder is a separate project.
 | Folder | Description |
 |---|---|
 | [hinge-demo](hinge-demo) | Webcam-based laptop lid angle estimation + frosted-glass transition overlay / 웹캠 힌지 각도 추정 + 전환 연출 |
-| [usb-mirror](usb-mirror) | Android screen mirroring over USB without a capture card / 캡처보드 없는 안드로이드 USB 화면 미러링 |
-| [omega-spatial](omega-spatial) | Real-time spatial audio engine (single file) / 실시간 공간음향 엔진(단일 파일) |
-| [webcam-enhancer](webcam-enhancer) | Real-time webcam correction to a virtual camera / 웹캠 실시간 화질 보정 + 가상 카메라 출력 |
+
+### Moved / 이전한 프로젝트
+
+`usb-mirror`, `omega-spatial` and `webcam-enhancer` moved to [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation).
+`usb-mirror`, `omega-spatial`, `webcam-enhancer`는 [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation)으로 옮겼습니다.
 
 ## Status / 상태
 
