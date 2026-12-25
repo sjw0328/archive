@@ -1,0 +1,78 @@
+{
+ "vocadito": {
+  "rule": {
+   "target_acc": 0.7133,
+   "note_f1": 0.6896,
+   "off_by_1": 0.097
+  },
+  "tuned": {
+   "target_acc": 0.7065,
+   "note_f1": 0.6957,
+   "off_by_1": 0.0992
+  },
+  "model": {
+   "target_acc": 0.6521,
+   "note_f1": 0.6759,
+   "off_by_1": 0.1469
+  }
+ },
+ "vocalset_test": {
+  "0": {
+   "rule": 0.8398664193022392,
+   "tuned": 0.8428875277130127,
+   "model": 0.956545695115776
+  },
+  "0.25": {
+   "rule": 0.8111047646220723,
+   "tuned": 0.8152772240820348,
+   "model": 0.9301087380049179
+  },
+  "0.4": {
+   "rule": 0.7367233119799781,
+   "tuned": 0.7575310072956163,
+   "model": 0.8780591580799468
+  }
+ },
+ "diff95": {
+  "rule": [
+   -0.0805,
+   -0.0426
+  ],
+  "tuned": [
+   -0.0742,
+   -0.0351
+  ]
+ },
+ "tuned_vs_rule95": [
+  -0.0132,
+  -0.0001
+ ],
+ "checks": {
+  "primary": false,
+  "f1": false,
+  "vocalset": true,
+  "off": false
+ },
+ "win": false,
+ "chosen": {
+  "tuned": {
+   "switch_cost": 14.0,
+   "width": 1.0,
+   "cap": 9.0,
+   "min_note": 7
+  },
+  "model": {
+   "switch_cost": 26.0,
+   "min_note": 11,
+   "mix": 1.0,
+   "sw0": 8.0,
+   "swk": 3.0,
+   "lam": 2.0
+  },
+  "val": {
+   "rule": null,
+   "tuned": 0.8184177012447225,
+   "model": 0.9204028085010784
+  }
+ }
+}

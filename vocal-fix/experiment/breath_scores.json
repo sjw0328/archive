@@ -1,0 +1,61 @@
+{
+ "val": {
+  "old": {
+   "event_F1": 0.164,
+   "precision": 0.261,
+   "recall": 0.12,
+   "frame_F1": 0.144,
+   "wrong_cut_sec": 3.7,
+   "hit_fp_miss": [
+    6,
+    17,
+    44
+   ]
+  },
+  "new": {
+   "event_F1": 0.686,
+   "precision": 0.655,
+   "recall": 0.72,
+   "frame_F1": 0.553,
+   "wrong_cut_sec": 9.2,
+   "hit_fp_miss": [
+    36,
+    19,
+    14
+   ]
+  }
+ },
+ "test": {
+  "old": {
+   "event_F1": 0.427,
+   "precision": 0.586,
+   "recall": 0.336,
+   "frame_F1": 0.333,
+   "wrong_cut_sec": 9.1,
+   "hit_fp_miss": [
+    41,
+    29,
+    81
+   ]
+  },
+  "new": {
+   "event_F1": 0.739,
+   "precision": 0.724,
+   "recall": 0.754,
+   "frame_F1": 0.592,
+   "wrong_cut_sec": 20.3,
+   "hit_fp_miss": [
+    92,
+    35,
+    30
+   ]
+  }
+ },
+ "win": false,
+ "threshold": 0.8,
+ "min_frames": 8,
+ "diff95": [
+  0.211,
+  0.433
+ ]
+}

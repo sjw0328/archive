@@ -1,0 +1,1 @@
+{"tuned": {"switch_cost": 14.0, "width": 1.0, "cap": 9.0, "min_note": 7}, "model": {"switch_cost": 26.0, "min_note": 11, "mix": 1.0, "sw0": 8.0, "swk": 3.0, "lam": 2.0}, "val": {"rule": null, "tuned": 0.8184177012447225, "model": 0.9204028085010784}}

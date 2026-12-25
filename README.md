@@ -10,6 +10,7 @@ Each folder is a separate project.
 | Folder | Description |
 |---|---|
 | [hinge-demo](hinge-demo) | Webcam-based laptop lid angle estimation + frosted-glass transition overlay / 웹캠 힌지 각도 추정 + 전환 연출 |
+| [vocal-fix](vocal-fix) | Pitch, breath, tone and loudness correction for a cappella recordings + backing-track mixing / 무반주 노래 보정 + 반주 믹싱 |
 
 ### Moved / 이전한 프로젝트
 

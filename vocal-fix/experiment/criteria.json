@@ -1,0 +1,5 @@
+{"written_before_training": true,
+ "arms": ["rule: 현재 notes()", "tuned: notes()의 숫자만 검증용 가수로 조정", "model"],
+ "primary": "vocadito 40곡 목표음 정확도(두 채점자 평균, 자동 키). 곡 단위 짝지은 부트스트랩 95% 구간 하한 > 0, rule과 tuned 둘 다 상대로",
+ "guards": ["vocadito 음 단위 F1(시작 50ms, 음높이 50센트)이 rule보다 .01 넘게 낮아지지 않음", "VocalSet 시험 가수 목표음 정확도가 rule보다 .01 넘게 낮아지지 않음(음정 흔들기 0/.25/.4 평균)", "vocadito에서 1반음 넘게 빗나간 시간이 rule보다 늘지 않음"],
+ "train_runs": 1, "test_use": "최종 1회"}
